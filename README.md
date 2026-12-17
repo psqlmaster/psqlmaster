@@ -10,9 +10,9 @@ Email: globalalek@gmail.com
 
 - [gorgona](https://github.com/psqlmaster/gorgona) - hash-chained P2P distributed cron and remote command execution (C)
 - [pgsyswatch](https://github.com/psqlmaster/pgsyswatch) - PostgreSQL extension for monitoring system processes (C)
+- [narrowcat](https://github.com/psqlmaster/narrowcat) - reading-first Hugo theme  
 - [td](https://github.com/psqlmaster/td) - minimal context-aware todo manager for the command line (Shell)
 - [jump](https://github.com/psqlmaster/jump) - lightweight zero-dependency directory aliases module (Shell)
-- [narrowcat](https://github.com/psqlmaster/narrowcat) - reading-first Hugo theme
 
 #### Stack
 
